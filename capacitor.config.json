@@ -1,0 +1,8 @@
+{
+  "appId": "com.neonblast.game",
+  "appName": "Neon Blast",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
